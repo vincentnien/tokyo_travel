@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>東京夏日家族之旅 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Shippori+Mincho:wght@400;600;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    /* ── CSS Variables ── */
+    :root {
+      --ink:       #1a1208;
+      --paper:     #fdf6ec;
+      --gold:      #c8922a;
+      --gold-lt:   #f0d080;
+      --red:       #c0392b;
+      --indigo:    #2c3e6b;
+      --teal:      #2a6b6b;
+      --sakura:    #e8c4b0;
+      --cream:     #f7edda;
+      --stamp-red: #c0392b;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: 'Noto Serif TC', serif;
+      overflow-x: hidden;
+    }
+
+    /* ── Grain Overlay ── */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    /* ── Hero ── */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: var(--indigo);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 60% at 50% 110%, #c8922a44 0%, transparent 70%),
+        radial-gradient(ellipse 60% 80% at 20% 20%, #ffffff0a 0%, transparent 60%),
+        linear-gradient(170deg, #1a2340 0%, #2c3e6b 40%, #1a2340 100%);
+    }
+
+    /* Firework rings */
+    .firework {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid #c8922a33;
+      animation: pulse-ring 4s ease-in-out infinite;
+    }
+    .firework:nth-child(1){ width:300px; height:300px; top:10%; right:5%;  animation-delay:0s; }
+    .firework:nth-child(2){ width:180px; height:180px; top:15%; right:12%; animation-delay:0.5s; border-color:#f0d08044; }
+    .firework:nth-child(3){ width:500px; height:500px; top:5%;  right:-8%; animation-delay:1s; border-color:#c8922a1a; }
+    .firework:nth-child(4){ width:120px; height:120px; bottom:20%; left:8%; animation-delay:1.5s; border-color:#e8c4b033; }
+
+    @keyframes pulse-ring {
+      0%, 100% { transform: scale(1);   opacity: .6; }
+      50%       { transform: scale(1.08); opacity: 1;  }
+    }
+
+    /* Lantern strings */
+    .lantern-row {
+      position: absolute;
+      top: 0; left: -5%; right: -5%;
+      display: flex;
+      gap: 40px;
+      justify-content: space-around;
+    }
+    .lantern {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: sway 3s ease-in-out infinite;
+    }
+    .lantern:nth-child(even){ animation-delay: 1.5s; }
+    .lantern-string { width: 1px; height: 40px; background: #c8922a99; }
+    .lantern-body {
+      width: 18px; height: 24px;
+      background: radial-gradient(ellipse at 40% 35%, #f0d080, #c8922a);
+      border-radius: 50%;
+      box-shadow: 0 0 10px #c8922a88, 0 0 20px #c8922a44;
+    }
+    .lantern-tail { width: 1px; height: 8px; background: #c8922a88; }
+    @keyframes sway {
+      0%, 100% { transform: rotate(-4deg); }
+      50%       { transform: rotate(4deg); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .hero-eyebrow {
+      font-family: 'DM Mono', monospace;
+      font-size: .75rem;
+      letter-spacing: .25em;
+      color: var(--gold-lt);
+      text-transform: uppercase;
+      opacity: .8;
+      margin-bottom: 1.5rem;
+      animation: fadeUp .8s ease both;
+    }
+
+    .hero-title {
+      font-family: 'Shippori Mincho', serif;
+      font-size: clamp(3rem, 10vw, 7rem);
+      font-weight: 800;
+      line-height: 1;
+      color: #fff;
+      letter-spacing: -.02em;
+      animation: fadeUp .8s .15s ease both;
+    }
+
+    .hero-title span {
+      display: block;
+      background: linear-gradient(135deg, var(--gold-lt), var(--gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-sub {
+      margin-top: 1.5rem;
+      font-size: clamp(1rem, 2.5vw, 1.4rem);
+      color: #ffffffbb;
+      letter-spacing: .1em;
+      animation: fadeUp .8s .3s ease both;
+    }
+
+    .hero-date {
+      margin-top: 2.5rem;
+      display: inline-flex;
+      gap: 1rem;
+      align-items: center;
+      animation: fadeUp .8s .45s ease both;
+    }
+    .hero-date-pill {
+      padding: .5rem 1.4rem;
+      border: 1px solid var(--gold);
+      border-radius: 50px;
+      font-family: 'DM Mono', monospace;
+      font-size: .85rem;
+      color: var(--gold-lt);
+      letter-spacing: .1em;
+    }
+    .hero-date-sep { color: var(--gold); font-size: 1.2rem; }
+
+    .hero-badge {
+      margin-top: 3rem;
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      animation: fadeUp .8s .6s ease both;
+    }
+    .badge {
+      padding: .4rem 1rem;
+      background: #ffffff12;
+      border: 1px solid #ffffff22;
+      border-radius: 4px;
+      font-size: .78rem;
+      color: #ffffffcc;
+      letter-spacing: .05em;
+      backdrop-filter: blur(4px);
+    }
+
+    .scroll-hint {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .5rem;
+      color: #ffffff44;
+      font-size: .7rem;
+      letter-spacing: .15em;
+      animation: fadeUp 1s 1s ease both;
+    }
+    .scroll-arrow {
+      width: 20px; height: 20px;
+      border-right: 1.5px solid #ffffff44;
+      border-bottom: 1.5px solid #ffffff44;
+      transform: rotate(45deg);
+      animation: bounce 1.5s infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: rotate(45deg) translateY(0); }
+      50%       { transform: rotate(45deg) translateY(5px); }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ── Flight Info ── */
+    .hero-flights {
+      margin-top: 2.5rem;
+      display: flex;
+      gap: 1.2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      animation: fadeUp .8s .75s ease both;
+    }
+
+    .flight-card {
+      background: #ffffff0f;
+      border: 1px solid #c8922a55;
+      border-radius: 12px;
+      padding: 1.1rem 1.4rem;
+      backdrop-filter: blur(6px);
+      text-align: left;
+      min-width: 240px;
+      position: relative;
+      overflow: hidden;
+    }
+    .flight-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .flight-dir {
+      font-family: 'DM Mono', monospace;
+      font-size: .65rem;
+      letter-spacing: .15em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: .35rem;
+    }
+    .flight-num {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: .5rem;
+    }
+    .flight-route {
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+      font-size: .72rem;
+      color: #ffffffaa;
+      margin-bottom: .4rem;
+      font-family: 'DM Mono', monospace;
+    }
+    .flight-arrow { color: var(--gold); }
+    .flight-time {
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+      margin-bottom: .3rem;
+    }
+    .flight-dep, .flight-arr {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--gold-lt);
+      line-height: 1;
+    }
+    .flight-sep { color: #ffffff66; font-size: .9rem; }
+    .flight-dur {
+      font-size: .65rem;
+      color: #ffffff66;
+      font-family: 'DM Mono', monospace;
+      letter-spacing: .04em;
+    }
+    .flight-date {
+      font-size: .75rem;
+      color: #ffffffbb;
+      margin-bottom: .4rem;
+      font-weight: 600;
+    }
+    .flight-verified {
+      font-size: .63rem;
+      color: #4ade80cc;
+      font-family: 'DM Mono', monospace;
+      letter-spacing: .04em;
+    }
+
+    /* ── Hotel banner ── */
+    .hotel-banner {
+      background: linear-gradient(135deg, #2c1a40 0%, #1a2340 100%);
+      border-top: 1px solid #c8922a33;
+    }
+    .hotel-inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .hotel-icon { font-size: 3rem; flex-shrink: 0; }
+    .hotel-info { flex: 1; }
+    .hotel-label {
+      font-family: 'DM Mono', monospace;
+      font-size: .68rem;
+      letter-spacing: .15em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: .3rem;
+    }
+    .hotel-name {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: .4rem;
+    }
+    .hotel-detail {
+      font-size: .82rem;
+      color: #ffffffaa;
+      line-height: 1.7;
+    }
+    .hotel-tags {
+      display: flex;
+      gap: .5rem;
+      flex-wrap: wrap;
+      margin-top: .6rem;
+    }
+    .hotel-tag {
+      padding: .25rem .7rem;
+      border-radius: 3px;
+      font-size: .68rem;
+      font-family: 'DM Mono', monospace;
+      letter-spacing: .05em;
+      background: #c8922a22;
+      color: var(--gold-lt);
+      border: 1px solid var(--gold);
+    }
+
+    /* ── Overview Strip ── */
+    .overview {
+      background: var(--indigo);
+      padding: 1.5rem 2rem;
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      border-top: 1px solid #ffffff11;
+    }
+    .ov-item {
+      text-align: center;
+    }
+    .ov-num {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+    }
+    .ov-label {
+      font-size: .72rem;
+      color: #ffffff88;
+      letter-spacing: .1em;
+      margin-top: .25rem;
+    }
+
+    /* ── Section wrapper ── */
+    .section {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 5rem 2rem;
+    }
+
+    .section-title {
+      font-family: 'Shippori Mincho', serif;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      font-weight: 800;
+      margin-bottom: .5rem;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -6px; left: 0;
+      width: 60%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+      border-radius: 2px;
+    }
+    .section-desc {
+      margin-top: 1.2rem;
+      margin-bottom: 3rem;
+      color: #555;
+      line-height: 1.9;
+      font-size: .95rem;
+      max-width: 680px;
+    }
+
+    /* ── Day Cards ── */
+    .days-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5rem;
+    }
+
+    .day-card {
+      background: #fff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 4px 30px #c8922a18, 0 1px 4px #0002;
+      display: grid;
+      grid-template-columns: 160px 1fr;
+      transition: transform .25s, box-shadow .25s;
+    }
+    .day-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px #c8922a28, 0 2px 8px #0003;
+    }
+
+    .day-sidebar {
+      padding: 2rem 1.2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      gap: .5rem;
+      position: relative;
+    }
+
+    .day-num {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1;
+      color: #fff;
+    }
+    .day-label {
+      font-family: 'DM Mono', monospace;
+      font-size: .65rem;
+      letter-spacing: .12em;
+      color: #ffffffcc;
+      text-transform: uppercase;
+    }
+    .day-date {
+      margin-top: .5rem;
+      font-size: .8rem;
+      color: #ffffffdd;
+      text-align: center;
+      font-weight: 600;
+    }
+    .day-dow {
+      font-size: .72rem;
+      color: #ffffff88;
+      letter-spacing: .06em;
+    }
+
+    /* Sidebar colors per day */
+    .day-1 .day-sidebar { background: linear-gradient(160deg, #2c3e6b, #1a2340); }
+    .day-2 .day-sidebar { background: linear-gradient(160deg, #5a2a6b, #2c1a40); }
+    .day-3 .day-sidebar { background: linear-gradient(160deg, #c0392b, #7a1a10); }
+    .day-4 .day-sidebar { background: linear-gradient(160deg, #2a6b6b, #1a3a3a); }
+    .day-5 .day-sidebar { background: linear-gradient(160deg, #c8922a, #7a5010); }
+
+    .day-icon {
+      margin-top: auto;
+      font-size: 2rem;
+      opacity: .5;
+    }
+
+    .day-body {
+      padding: 2rem 2rem 2rem 1.5rem;
+    }
+
+    .day-headline {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+      color: var(--ink);
+      padding-bottom: .75rem;
+      border-bottom: 1px solid #f0d08066;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    .tl-item {
+      display: grid;
+      grid-template-columns: 90px 1fr;
+      gap: 1rem;
+      align-items: start;
+    }
+
+    .tl-time {
+      font-family: 'DM Mono', monospace;
+      font-size: .72rem;
+      color: var(--gold);
+      letter-spacing: .06em;
+      text-align: right;
+      padding-top: .15rem;
+      font-weight: 500;
+    }
+
+    .tl-content {
+      position: relative;
+      padding-left: 1.2rem;
+    }
+    .tl-content::before {
+      content: '';
+      position: absolute;
+      left: 0; top: .45rem;
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    .tl-content::after {
+      content: '';
+      position: absolute;
+      left: 2.5px; top: calc(.45rem + 7px);
+      width: 1px;
+      height: calc(100% + .8rem);
+      background: #f0d08066;
+    }
+    .tl-item:last-child .tl-content::after { display: none; }
+
+    .tl-name {
+      font-weight: 700;
+      font-size: .95rem;
+      color: var(--ink);
+      margin-bottom: .25rem;
+    }
+
+    .tl-desc {
+      font-size: .83rem;
+      color: #666;
+      line-height: 1.7;
+    }
+
+    .tl-tags {
+      margin-top: .5rem;
+      display: flex;
+      gap: .4rem;
+      flex-wrap: wrap;
+    }
+    .tag {
+      font-size: .68rem;
+      padding: .2rem .6rem;
+      border-radius: 3px;
+      letter-spacing: .04em;
+      font-family: 'DM Mono', monospace;
+    }
+    .tag-food    { background: #fff3e0; color: #c8922a; border: 1px solid #f0d08088; }
+    .tag-fest    { background: #fce4ec; color: #c0392b; border: 1px solid #f8bbd088; }
+    .tag-art     { background: #e8f5e9; color: #2a6b4a; border: 1px solid #a5d6a788; }
+    .tag-shop    { background: #e3f2fd; color: #1565c0; border: 1px solid #90caf988; }
+    .tag-tip     { background: #f3e5f5; color: #6a1b9a; border: 1px solid #ce93d888; }
+    .tag-fire    { background: #fff8e1; color: #e65100; border: 1px solid #ffcc8088; }
+    .tag-relax   { background: #e0f7fa; color: #00695c; border: 1px solid #80deea88; }
+    .tag-new     { background: #c8922a22; color: #c8922a; border: 1px solid var(--gold); font-weight: 700; }
+
+    /* ── Tips / Add Section ── */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .tip-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.5rem;
+      border-left: 3px solid var(--gold);
+      box-shadow: 0 2px 12px #0001;
+    }
+    .tip-card.red   { border-color: var(--red); }
+    .tip-card.teal  { border-color: var(--teal); }
+    .tip-card.indigo{ border-color: var(--indigo); }
+
+    .tip-icon { font-size: 1.6rem; margin-bottom: .75rem; }
+    .tip-title {
+      font-family: 'Shippori Mincho', serif;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: .6rem;
+    }
+    .tip-body {
+      font-size: .82rem;
+      color: #555;
+      line-height: 1.8;
+    }
+    .tip-body li { margin-left: 1rem; margin-bottom: .3rem; }
+
+    /* ── Add / New section ── */
+    .add-section {
+      background: linear-gradient(135deg, #1a2340 0%, #2c3e6b 100%);
+      padding: 4rem 2rem;
+    }
+    .add-section .section-title { color: #fff; }
+    .add-section .section-title::after { background: linear-gradient(90deg, var(--gold), transparent); }
+    .add-section .section-desc { color: #ffffffaa; }
+
+    .add-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+    }
+    .add-card {
+      background: #ffffff0d;
+      border: 1px solid #ffffff1a;
+      border-radius: 12px;
+      padding: 1.4rem;
+      backdrop-filter: blur(4px);
+      transition: background .2s, transform .2s;
+    }
+    .add-card:hover {
+      background: #ffffff18;
+      transform: translateY(-2px);
+    }
+    .add-card-emoji { font-size: 1.8rem; margin-bottom: .7rem; }
+    .add-card-title {
+      font-family: 'Shippori Mincho', serif;
+      font-size: .95rem;
+      font-weight: 700;
+      color: var(--gold-lt);
+      margin-bottom: .5rem;
+    }
+    .add-card-body {
+      font-size: .8rem;
+      color: #ffffffaa;
+      line-height: 1.75;
+    }
+    .add-card-badge {
+      display: inline-block;
+      margin-top: .6rem;
+      font-size: .66rem;
+      padding: .2rem .6rem;
+      border-radius: 3px;
+      background: var(--gold);
+      color: #1a1208;
+      font-family: 'DM Mono', monospace;
+      font-weight: 500;
+      letter-spacing: .05em;
+    }
+
+    /* ── Map Section ── */
+    .map-strip {
+      background: var(--cream);
+      border-top: 1px solid #f0d08044;
+      border-bottom: 1px solid #f0d08044;
+    }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--ink);
+      color: #ffffff55;
+      text-align: center;
+      padding: 2rem;
+      font-size: .75rem;
+      letter-spacing: .08em;
+      font-family: 'DM Mono', monospace;
+    }
+    footer strong { color: var(--gold); }
+
+    /* ── Stamp ── */
+    .stamp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px; height: 64px;
+      border-radius: 50%;
+      border: 2.5px solid var(--stamp-red);
+      color: var(--stamp-red);
+      font-size: .6rem;
+      font-family: 'DM Mono', monospace;
+      letter-spacing: .12em;
+      text-align: center;
+      line-height: 1.3;
+      transform: rotate(-12deg);
+      opacity: .7;
+      flex-shrink: 0;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 640px) {
+      .day-card {
+        grid-template-columns: 1fr;
+      }
+      .day-sidebar {
+        flex-direction: row;
+        padding: 1.2rem 1.5rem;
+        gap: 1rem;
+        border-radius: 0;
+      }
+      .day-num { font-size: 2.5rem; }
+      .day-icon { margin-top: 0; margin-left: auto; }
+      .tl-item { grid-template-columns: 70px 1fr; }
+      .overview { gap: 1.5rem; }
+    }
+
+    /* Decorative wave divider */
+    .wave {
+      display: block;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+    }
+    .wave svg { display: block; }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <!-- Decorative lanterns -->
+  <div class="lantern-row">
+    <div class="lantern"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tail"></div></div>
+    <div class="lantern"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tail"></div></div>
+    <div class="lantern"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tail"></div></div>
+    <div class="lantern"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tail"></div></div>
+    <div class="lantern"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tail"></div></div>
+    <div class="lantern"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tail"></div></div>
+    <div class="lantern"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tail"></div></div>
+    <div class="lantern"><div class="lantern-string"></div><div class="lantern-body"></div><div class="lantern-tail"></div></div>
+  </div>
+  <!-- Firework rings -->
+  <div class="firework"></div>
+  <div class="firework"></div>
+  <div class="firework"></div>
+  <div class="firework"></div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">Family Trip • Tokyo Summer 2026</p>
+    <h1 class="hero-title">
+      東京
+      <span>夏日祭典</span>
+    </h1>
+    <p class="hero-sub">煙火・盆踴・花火大會 ── 十人家族の最強五日</p>
+    <div class="hero-date">
+      <span class="hero-date-pill">7月30日 (四)</span>
+      <span class="hero-date-sep">→</span>
+      <span class="hero-date-pill">8月3日 (一)</span>
+    </div>
+    <div class="hero-badge">
+      <span class="badge">🏠 MIMARU SUITES 淺草</span>
+      <span class="badge">🚐 專屬包車接送</span>
+      <span class="badge">🎆 花火大會</span>
+      <span class="badge">🥁 3大祭典</span>
+      <span class="badge">👘 浴衣體驗</span>
+    </div>
+    <!-- Flight info bar -->
+    <div class="hero-flights">
+      <div class="flight-card">
+        <div class="flight-dir">✈ 去程</div>
+        <div class="flight-num">虎航 IT280</div>
+        <div class="flight-route">
+          <span class="flight-city">高雄 KHH</span>
+          <span class="flight-arrow">──────▶</span>
+          <span class="flight-city">東京成田 NRT</span>
+        </div>
+        <div class="flight-time">
+          <span class="flight-dep">08:05</span>
+          <span class="flight-sep">→</span>
+          <span class="flight-arr">12:40</span>
+          <span class="flight-dur">飛行約 3h35m</span>
+        </div>
+        <div class="flight-date">7月30日（四）</div>
+        <div class="flight-verified">✓ 已比對虎航官網時刻表，時間正確</div>
+      </div>
+      <div class="flight-card">
+        <div class="flight-dir">✈ 回程</div>
+        <div class="flight-num">虎航 IT281</div>
+        <div class="flight-route">
+          <span class="flight-city">東京成田 NRT</span>
+          <span class="flight-arrow">──────▶</span>
+          <span class="flight-city">高雄 KHH</span>
+        </div>
+        <div class="flight-time">
+          <span class="flight-dep">11:50</span>
+          <span class="flight-sep">→</span>
+          <span class="flight-arr">15:00</span>
+          <span class="flight-dur">飛行約 3h10m</span>
+        </div>
+        <div class="flight-date">8月3日（一）</div>
+        <div class="flight-verified">✓ 已比對虎航官網時刻表，時間正確</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>SCROLL</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- Hotel Banner -->
+<div class="hotel-banner">
+  <div class="hotel-inner">
+    <div class="hotel-icon">🏨</div>
+    <div class="hotel-info">
+      <div class="hotel-label">住宿 · 5泊</div>
+      <div class="hotel-name">MIMARU SUITES 東京淺草</div>
+      <div class="hotel-detail">
+        位於淺草寺步行圈內，提供寬敞套房含廚房設備，最適合 10 人家族包棟入住。<br>
+        廚房備齊烹飪器具，可自行料理早餐與派對晚宴；洗衣機讓浴衣隨洗隨乾。
+      </div>
+      <div class="hotel-tags">
+        <span class="hotel-tag">🍳 全配廚房</span>
+        <span class="hotel-tag">👨‍👩‍👧‍👦 家族套房</span>
+        <span class="hotel-tag">📍 淺草寺徒步圈</span>
+        <span class="hotel-tag">🧺 洗衣機</span>
+        <span class="hotel-tag">🛗 電梯</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Overview strip -->
+<div class="overview">
+  <div class="ov-item"><div class="ov-num">5</div><div class="ov-label">天數</div></div>
+  <div class="ov-item"><div class="ov-num">10</div><div class="ov-label">家族成員</div></div>
+  <div class="ov-item"><div class="ov-num">3</div><div class="ov-label">夏日祭典</div></div>
+  <div class="ov-item"><div class="ov-num">1.4萬</div><div class="ov-label">花火発数</div></div>
+  <div class="ov-item"><div class="ov-num">8</div><div class="ov-label">浴衣体験</div></div>
+</div>
+
+<!-- wave -->
+<div class="wave">
+  <svg viewBox="0 0 1440 40" xmlns="http://www.w3.org/2000/svg">
+    <path fill="#fdf6ec" d="M0,20 C360,40 1080,0 1440,20 L1440,40 L0,40 Z"/>
+  </svg>
+</div>
+
+<!-- ═══════════════════════════════ DAYS ═══════════════════════════════ -->
+<div class="section">
+  <h2 class="section-title">五日完整行程</h2>
+  <p class="section-desc">
+    已根據 2026 年夏季祭典時程、東京在地旅遊推薦及家族需求優化。
+    <span style="color:var(--gold);font-weight:700;">✦ 新增</span> 標示為優化後加入的建議。
+  </p>
+
+  <div class="days-grid">
+
+    <!-- ────── DAY 1 ────── -->
+    <article class="day-card day-1">
+      <div class="day-sidebar">
+        <div>
+          <div class="day-num">01</div>
+          <div class="day-label">Day One</div>
+          <div class="day-date">7 月 30 日</div>
+          <div class="day-dow">Thursday</div>
+        </div>
+        <div class="day-icon">🏮</div>
+      </div>
+      <div class="day-body">
+        <div class="day-headline">抵達東京 ✦ 築地盆踴首夜</div>
+        <div class="timeline">
+
+          <div class="tl-item">
+            <div class="tl-time">早上</div>
+            <div class="tl-content">
+              <div class="tl-name">✈ 機場接機 → 飯店寄放行李</div>
+              <div class="tl-desc">IT280 落地成田 12:40，預約 10 人座包車在入境大廳等候，直接接送至 MIMARU SUITES 淺草寄放行李（徒步距離即可抵達淺草寺周邊）。</div>
+              <div class="tl-tags"><span class="tag tag-tip">包車接送</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">中午</div>
+            <div class="tl-content">
+              <div class="tl-name">🍜 東京車站一番街 — 拉麵街</div>
+              <div class="tl-desc">六厘舍沾麵、東京鹽拉麵等全日本名店匯聚。10 人用餐建議分批進入（等候約 20–30 分鐘）。</div>
+              <div class="tl-tags"><span class="tag tag-food">美食</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">下午</div>
+            <div class="tl-content">
+              <div class="tl-name">🛒 日本橋三越百貨地下超市</div>
+              <div class="tl-desc">採買 A5 和牛、山梨水蜜桃、頂級清酒，準備晚上的飯店派對食材。</div>
+              <div class="tl-tags"><span class="tag tag-shop">採買</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">新增 ✦</div>
+            <div class="tl-content">
+              <div class="tl-name">🌻 葛西臨海公園散步（可選）</div>
+              <div class="tl-desc">若抵達時間較早且長輩體力允許，可順道前往葛西臨海公園（車程約 15 分鐘），讓小孩在海邊跑一跑，不需門票，比台場更靜。</div>
+              <div class="tl-tags"><span class="tag tag-new">★ 新增建議</span><span class="tag tag-relax">親子</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">18:00–21:00</div>
+            <div class="tl-content">
+              <div class="tl-name">🪷 築地本願寺盆踴大會（第一晚）</div>
+              <div class="tl-desc">祭典首夜人潮相對輕鬆，適合全家圍著高台學跳盆踴。現場有鳥藤烤雞串、松露玉子燒等築地名店屋台。建議 17:30 前抵達佔位，長輩可坐周邊椅區觀看。</div>
+              <div class="tl-tags"><span class="tag tag-fest">祭典</span><span class="tag tag-food">屋台美食</span><span class="tag tag-tip">免費入場</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">夜晚</div>
+            <div class="tl-content">
+              <div class="tl-name">🥩 飯店和牛派對</div>
+              <div class="tl-desc">包棟飯店廚房使用，享用白天採買的 A5 和牛、水蜜桃與清酒，一邊聊今日見聞。</div>
+              <div class="tl-tags"><span class="tag tag-food">派對</span><span class="tag tag-relax">家族時光</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+    <!-- ────── DAY 2 ────── -->
+    <article class="day-card day-2">
+      <div class="day-sidebar">
+        <div>
+          <div class="day-num">02</div>
+          <div class="day-label">Day Two</div>
+          <div class="day-date">7 月 31 日</div>
+          <div class="day-dow">Friday</div>
+        </div>
+        <div class="day-icon">👘</div>
+      </div>
+      <div class="day-body">
+        <div class="day-headline">淺草浴衣日 ✦ 神樂坂阿波舞之夜</div>
+        <div class="timeline">
+
+          <div class="tl-item">
+            <div class="tl-time">早上</div>
+            <div class="tl-content">
+              <div class="tl-name">🍳 飯店自製日式早餐</div>
+              <div class="tl-desc">善用包棟廚房，煮一頓悠閒豐盛的早餐。這也是旅途中最放鬆的家族時光。</div>
+              <div class="tl-tags"><span class="tag tag-relax">家族時光</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">10:00</div>
+            <div class="tl-content">
+              <div class="tl-name">👘 淺草寺 — 浴衣著付體驗</div>
+              <div class="tl-desc">8 人換上預約浴衣。建議選在仲見世通附近的和服店（如 淺草VASARA），整套含頭飾、髮型整理。換好後即可直接在雷門拍攝家族大合照。</div>
+              <div class="tl-tags"><span class="tag tag-art">文化體驗</span><span class="tag tag-tip">需提前預約</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">下午</div>
+            <div class="tl-content">
+              <div class="tl-name">📸 雷門 → 仲見世通散策</div>
+              <div class="tl-desc">穿浴衣在雷門前拍合照（建議早上 10 點前人潮較少），再逛仲見世通買人形燒、雷おこし等傳統點心。</div>
+              <div class="tl-tags"><span class="tag tag-food">點心</span><span class="tag tag-art">拍照打卡</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">新增 ✦</div>
+            <div class="tl-content">
+              <div class="tl-name">🏯 淺草周邊加碼：隅田川散步橋</div>
+              <div class="tl-desc">穿著浴衣漫步吾妻橋或言問橋，背景是晴空塔，是這趟旅行最出片的場景之一。適合傍晚出發前的空檔。</div>
+              <div class="tl-tags"><span class="tag tag-new">★ 新增建議</span><span class="tag tag-art">拍照打卡</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">18:00–21:00</div>
+            <div class="tl-content">
+              <div class="tl-name">💃 神樂坂祭 — 阿波舞巡演</div>
+              <div class="tl-desc">約 20 支舞隊在石板坡道上盛大演出，是東京最具江戶情調的夏日祭典。建議 17:30 先到神樂坂吃毘沙門天周邊的法式料理或鰻魚飯（神樂坂有許多高端日法餐廳）再觀賞阿波舞。</div>
+              <div class="tl-tags"><span class="tag tag-fest">祭典</span><span class="tag tag-art">阿波舞</span><span class="tag tag-tip">免費觀賞</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">新增 ✦</div>
+            <div class="tl-content">
+              <div class="tl-name">🍷 神樂坂巷弄夜食</div>
+              <div class="tl-desc">神樂坂是東京著名的「法國味日本街」，有大量高品質小館。祭典結束後在橫丁小巷找家居酒屋或甜點店，讓這個夜晚更完整。</div>
+              <div class="tl-tags"><span class="tag tag-new">★ 新增建議</span><span class="tag tag-food">神樂坂美食</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+    <!-- ────── DAY 3 ────── -->
+    <article class="day-card day-3">
+      <div class="day-sidebar">
+        <div>
+          <div class="day-num">03</div>
+          <div class="day-label">Day Three</div>
+          <div class="day-date">8 月 1 日</div>
+          <div class="day-dow">Saturday</div>
+        </div>
+        <div class="day-icon">🎆</div>
+      </div>
+      <div class="day-body">
+        <div class="day-headline">重頭戲：江戶川花火大會 🔥</div>
+        <div class="timeline">
+
+          <div class="tl-item">
+            <div class="tl-time">早上</div>
+            <div class="tl-content">
+              <div class="tl-name">😴 睡到自然醒 + 洗衣</div>
+              <div class="tl-desc">前兩天祭典耗體力，今天早上刻意輕鬆。利用飯店洗衣機清洗浴衣及衣物，為今晚大戰養足精神。</div>
+              <div class="tl-tags"><span class="tag tag-relax">休息</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">中午</div>
+            <div class="tl-content">
+              <div class="tl-name">🍣 銀座・丸之內 — 高級壽司 or 和牛割烹</div>
+              <div class="tl-desc">今天是行程高潮，午餐吃好一點。建議提前預約 8 人以上可接受的店家，如「久兵衛」（壽司）或「人形町今半」（壽喜燒）。</div>
+              <div class="tl-tags"><span class="tag tag-food">頂級午餐</span><span class="tag tag-tip">需提前預約</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">新增 ✦</div>
+            <div class="tl-content">
+              <div class="tl-name">🛍 花火前採買補給</div>
+              <div class="tl-desc">
+                前往超市或便利商店備好「觀賞花火套組」：
+                野餐墊 × 2、蚊香貼片、補水鹽錠、零食飲料、輕薄外套（河邊晚風涼）。
+              </div>
+              <div class="tl-tags"><span class="tag tag-new">★ 新增建議</span><span class="tag tag-tip">必備清單</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">16:00 出發</div>
+            <div class="tl-content">
+              <div class="tl-name">🚐 包車前往江戶川篠崎公園</div>
+              <div class="tl-desc">建議 16:00 準時出發，預留充足停車與步行時間。包車可停於篠崎公園附近停車場，步行至河岸觀賞點。</div>
+              <div class="tl-tags"><span class="tag tag-tip">包車</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">17:30</div>
+            <div class="tl-content">
+              <div class="tl-name">🍡 周邊屋台覓食</div>
+              <div class="tl-desc">花火前在河岸周邊逛攤販，吃炒麵、章魚燒、刨冰。這段等待時間也是絕佳的家族互動時刻。</div>
+              <div class="tl-tags"><span class="tag tag-food">屋台</span><span class="tag tag-new">★ 新增建議</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">19:15–20:30</div>
+            <div class="tl-content">
+              <div class="tl-name">🎆 江戶川花火大會（1.4 萬発）</div>
+              <div class="tl-desc">
+                開場 5 秒連發 1,000 発的震撼效果，全家在河岸邊野餐觀賞。
+                ⚠️ 注意：當晚氣溫高，備好搖扇；煙火結束後直接由包車接回，避開人潮地獄。
+              </div>
+              <div class="tl-tags"><span class="tag tag-fire">煙火大會</span><span class="tag tag-tip">包車回飯店</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+    <!-- ────── DAY 4 ────── -->
+    <article class="day-card day-4">
+      <div class="day-sidebar">
+        <div>
+          <div class="day-num">04</div>
+          <div class="day-label">Day Four</div>
+          <div class="day-date">8 月 2 日</div>
+          <div class="day-dow">Sunday</div>
+        </div>
+        <div class="day-icon">🌊</div>
+      </div>
+      <div class="day-body">
+        <div class="day-headline">豐洲 TeamLab ✦ 台場休閒 ✦ 盆踴壓軸</div>
+        <div class="timeline">
+
+          <div class="tl-item">
+            <div class="tl-time">早上</div>
+            <div class="tl-content">
+              <div class="tl-name">🌊 TeamLab Planets（豐洲）</div>
+              <div class="tl-desc">
+                注意：正確地址是「豐洲」，非台場，請提前確認包車路線。
+                建議預約 10:00 早場（旺季等待最短）。全員需脫鞋涉水，小孩穿可弄濕的短褲最方便，館內有免費借短褲服務。
+              </div>
+              <div class="tl-tags"><span class="tag tag-art">藝術裝置</span><span class="tag tag-tip">需預約購票</span><span class="tag tag-tip">豐洲非台場</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">中午</div>
+            <div class="tl-content">
+              <div class="tl-name">🤖 台場購物 + 1:1 鋼彈</div>
+              <div class="tl-desc">DiverCity Tokyo 內的鋼彈模型展示免費參觀，周邊餐廳選擇多，適合大家各自選擇想吃的。</div>
+              <div class="tl-tags"><span class="tag tag-art">打卡景點</span><span class="tag tag-food">台場美食</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">新增 ✦</div>
+            <div class="tl-content">
+              <div class="tl-name">🌅 台場海濱公園 & 彩虹大橋散步</div>
+              <div class="tl-desc">飯後在台場海濱公園散步，欣賞彩虹大橋與東京灣景色。傍晚時分光線絕美，是家族照最佳場景之一。長輩也可在海邊椅子休息。</div>
+              <div class="tl-tags"><span class="tag tag-new">★ 新增建議</span><span class="tag tag-relax">散步</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">下午</div>
+            <div class="tl-content">
+              <div class="tl-name">🛍 銀座伴手禮採買（年輕人）</div>
+              <div class="tl-desc">年輕人前往銀座掃貨，長輩可搭包車先回飯店休息。GINZA SIX、松屋銀座地下食品街最佳。
+                <br>⚠️ <strong>這也是全程最後採買機會！</strong>清單：NY Perfect Cheese、東京芭娜娜、PRESS BUTTER SAND、資生堂 Parlour 餅乾、榮太樓糖。持護照可現場退稅。</div>
+              <div class="tl-tags"><span class="tag tag-shop">採買</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">晚上（體力許可）</div>
+            <div class="tl-content">
+              <div class="tl-name">🪷 築地本願寺盆踴（壓軸最終夜）</div>
+              <div class="tl-desc">最後一晚氣氛最熱烈，全東京的舞者齊聚。若前三天已累積足夠體力，務必把握這個機會，為夏日畫下完美句點！</div>
+              <div class="tl-tags"><span class="tag tag-fest">祭典壓軸</span><span class="tag tag-tip">免費入場</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+    <!-- ────── DAY 5 ────── -->
+    <article class="day-card day-5">
+      <div class="day-sidebar">
+        <div>
+          <div class="day-num">05</div>
+          <div class="day-label">Day Five</div>
+          <div class="day-date">8 月 3 日</div>
+          <div class="day-dow">Monday</div>
+        </div>
+        <div class="day-icon">✈️</div>
+      </div>
+      <div class="day-body">
+        <div class="day-headline">打包收行李 ✦ 賦歸台灣</div>
+        <div class="timeline">
+
+          <div class="tl-item">
+            <div class="tl-time">前一晚 ★</div>
+            <div class="tl-content">
+              <div class="tl-name">🎁 伴手禮採買請移至 Day 4 下午！</div>
+              <div class="tl-desc">
+                Day 5 早上根本沒時間逛街，伴手禮務必在 <strong>Day 4 下午</strong>銀座採買時一起搞定。
+                推薦清單：NY Perfect Cheese、東京芭娜娜、PRESS BUTTER SAND、資生堂 Parlour 餅乾。
+                大丸、松屋銀座地下街均可一次掃貨，持護照退稅。
+              </div>
+              <div class="tl-tags"><span class="tag tag-shop">請提前採買</span><span class="tag tag-tip">⚠️ 重要提醒</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">06:00</div>
+            <div class="tl-content">
+              <div class="tl-name">⏰ 早起、快速用早餐</div>
+              <div class="tl-desc">今天是趕飛機日，建議前一晚把行李打包好。早上簡單吃飯店備品或便利商店早餐，不建議大廚房煮食（浪費時間）。</div>
+              <div class="tl-tags"><span class="tag tag-tip">建議前晚打包完畢</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">07:30</div>
+            <div class="tl-content">
+              <div class="tl-name">🚐 包車出發前往成田機場</div>
+              <div class="tl-desc">
+                從淺草到成田機場約 <strong>1 小時 15 分鐘</strong>（正常車況）。10 人 + 大行李箱，請確認包車為大型車或兩車搭配。
+                <br>⚠️ 若遇高速公路壅塞可能延長至 1.5–2 小時，<strong>07:30 出發最保險</strong>。
+              </div>
+              <div class="tl-tags"><span class="tag tag-tip">07:30 務必出發</span><span class="tag tag-tip">包車確認大型車</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">09:00</div>
+            <div class="tl-content">
+              <div class="tl-name">🛫 成田機場 — 報到 & 退稅</div>
+              <div class="tl-desc">
+                IT281 起飛時間 <strong>11:50</strong>，建議 09:00 前抵達機場：
+                <br>① 行李託運 Check-in（約 30 分鐘）
+                <br>② 出境退稅手續（約 20–30 分鐘，退稅金額高請排早）
+                <br>③ 出境安檢 → 免稅店最後掃貨（香妝、零食、酒類）
+              </div>
+              <div class="tl-tags"><span class="tag tag-shop">免稅店</span><span class="tag tag-tip">退稅請早排隊</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">10:30</div>
+            <div class="tl-content">
+              <div class="tl-name">🍜 機場內最後一頓日本料理</div>
+              <div class="tl-desc">成田機場第一、二航廈均有多家日式餐廳（拉麵、蕎麥麵、定食），手續辦完後悠閒吃一頓，是這趟旅程的完美收尾。</div>
+              <div class="tl-tags"><span class="tag tag-food">成田機場餐廳</span></div>
+            </div>
+          </div>
+
+          <div class="tl-item">
+            <div class="tl-time">11:50 → 15:00</div>
+            <div class="tl-content">
+              <div class="tl-name">✈ IT281 起飛 → 高雄落地</div>
+              <div class="tl-desc">飛行約 3 小時 10 分，15:00 抵達高雄國際機場。五天的夏日祭典家族旅行，圓滿完結！</div>
+              <div class="tl-tags"><span class="tag tag-fire">返程</span><span class="tag tag-relax">完美收官</span></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </article>
+
+  </div><!-- /.days-grid -->
+</div><!-- /.section -->
+
+<!-- ═══════════════════════════════ TIPS ═══════════════════════════════ -->
+<div style="background:var(--cream); border-top: 1px solid #f0d08033; border-bottom: 1px solid #f0d08033; padding: 4rem 0;">
+  <div class="section" style="padding-top:0; padding-bottom:0;">
+    <h2 class="section-title">實用旅遊提醒</h2>
+    <p class="section-desc">10 人家族特別注意事項，讓旅程更順暢。</p>
+    <div class="tips-grid">
+
+      <div class="tip-card">
+        <div class="tip-icon">☀️</div>
+        <div class="tip-title">東京七月高溫對策</div>
+        <div class="tip-body">
+          <ul>
+            <li>均溫 28–37°C，務必攜帶防曬乳 SPF50+</li>
+            <li>隨身補水鹽錠 + 2L 飲水</li>
+            <li>傍晚才安排戶外活動</li>
+            <li>車站免費發放的紙扇記得拿</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip-card red">
+        <div class="tip-icon">🎆</div>
+        <div class="tip-title">花火大會注意事項</div>
+        <div class="tip-body">
+          <ul>
+            <li>提早 2 小時以上抵達佔位</li>
+            <li>帶野餐墊（超市有售）</li>
+            <li>散場後千萬別搶搭電車，等 30 分鐘再走</li>
+            <li>包車是 10 人回程的最佳解法</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip-card teal">
+        <div class="tip-icon">👘</div>
+        <div class="tip-title">浴衣穿著技巧</div>
+        <div class="tip-body">
+          <ul>
+            <li>淺草 VASARA 等大型和服租借含整套服務</li>
+            <li>浴衣穿一整天體力消耗較大</li>
+            <li>備涼感噴霧降溫</li>
+            <li>帶小包包裝錢包、手機即可</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip-card indigo">
+        <div class="tip-icon">🌊</div>
+        <div class="tip-title">TeamLab Planets 重要事項</div>
+        <div class="tip-body">
+          <ul>
+            <li>地址在「豐洲」非台場，請確認</li>
+            <li>必須提前線上購票（常售罄）</li>
+            <li>全程需脫鞋，備防水袋放手機</li>
+            <li>小孩穿可弄濕的短褲最方便</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip-card">
+        <div class="tip-icon">🚐</div>
+        <div class="tip-title">10 人包車策略</div>
+        <div class="tip-body">
+          <ul>
+            <li>機場 ↔ 飯店、花火大會前後必包</li>
+            <li>祭典步行距離短，其他時段搭電車即可</li>
+            <li>確認包車可接行李（出發日）</li>
+            <li>司機備日文地址以防溝通問題</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip-card red">
+        <div class="tip-icon">🛍️</div>
+        <div class="tip-title">退稅採買技巧</div>
+        <div class="tip-body">
+          <ul>
+            <li>護照隨身攜帶，超過 5,000 円即可退稅</li>
+            <li>大丸、伊勢丹、松屋銀座皆有退稅服務台</li>
+            <li>機場退稅需預留 30 分鐘辦理</li>
+            <li>消耗品（食品）購買上限 50 萬円/人/日</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ NEW SPOTS ═══════════════════════════════ -->
+<div class="add-section">
+  <div class="section" style="padding-top:0; padding-bottom:0;">
+    <h2 class="section-title">優化新增景點說明</h2>
+    <p class="section-desc">根據 2026 東京在地推薦，在原行程基礎上加入的精選建議。</p>
+    <div class="add-grid">
+
+      <div class="add-card">
+        <div class="add-card-emoji">🌻</div>
+        <div class="add-card-title">葛西臨海公園（Day 1 備選）</div>
+        <div class="add-card-body">東京最大海濱公園，免費入場，有摩天輪、水族館、海灘。適合早到機場時的補充活動，小孩精力在這裡充分釋放。</div>
+        <span class="add-card-badge">DAY 1 可選</span>
+      </div>
+
+      <div class="add-card">
+        <div class="add-card-emoji">🌉</div>
+        <div class="add-card-title">隅田川橋上浴衣拍攝（Day 2）</div>
+        <div class="add-card-body">吾妻橋 + 晴空塔是東京最出片的組合，傍晚光線配上浴衣，是家族相冊裡最美的一張。離淺草步行 5 分鐘。</div>
+        <span class="add-card-badge">DAY 2 加碼</span>
+      </div>
+
+      <div class="add-card">
+        <div class="add-card-emoji">🍡</div>
+        <div class="add-card-title">神樂坂巷弄夜食（Day 2）</div>
+        <div class="add-card-body">神樂坂有「東京的巴黎」之稱，毘沙門橫丁等小巷隱藏許多高品質居酒屋、甜點店，阿波舞結束後就近享用。</div>
+        <span class="add-card-badge">DAY 2 晚餐</span>
+      </div>
+
+      <div class="add-card">
+        <div class="add-card-emoji">🎪</div>
+        <div class="add-card-title">花火前屋台體驗（Day 3）</div>
+        <div class="add-card-body">提早到篠崎公園附近逛屋台，炒麵、刨冰、超級球等，讓等待煙火的 1.5 小時也充滿樂趣，尤其小孩超愛。</div>
+        <span class="add-card-badge">DAY 3 前菜</span>
+      </div>
+
+      <div class="add-card">
+        <div class="add-card-emoji">🌅</div>
+        <div class="add-card-title">台場彩虹大橋黃昏（Day 4）</div>
+        <div class="add-card-body">台場海濱公園免費入場，傍晚東京灣的光線是一天中最美的時刻。長輩可坐椅子休息，年輕人追光拍照兩不誤。</div>
+        <span class="add-card-badge">DAY 4 散步</span>
+      </div>
+
+      <div class="add-card">
+        <div class="add-card-emoji">🛫</div>
+        <div class="add-card-title">成田機場最後一餐（Day 5）</div>
+        <div class="add-card-body">IT281 11:50 起飛，早上 07:30 就要出發，根本沒時間去東京車站。退稅、通關後在成田機場內吃最後一頓日式拉麵或蕎麥麵，才是合理的最終章。</div>
+        <span class="add-card-badge">DAY 5 修正</span>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+<footer>
+  <div style="margin-bottom:.5rem;">
+    <strong>東京夏日家族之旅 2026</strong> &nbsp;|&nbsp; 7/30 – 8/3
+  </div>
+  <div>行程優化整合自 GO TOKYO 官方資訊 & 2026 東京在地旅遊推薦 &nbsp;·&nbsp; 以愛製作 ❤️</div>
+</footer>
+
+</body>
+</html>
