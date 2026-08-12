@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <title>怪物猎人崛起 配装表</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+      background: #f5f5f5;
+      color: #222;
+      font-size: 13px;
+      padding: 16px;
+    }
+    h2 {
+      font-size: 15px;
+      margin: 16px 0 6px;
+      color: #333;
+      border-left: 4px solid #e06c00;
+      padding-left: 8px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      margin-bottom: 16px;
+    }
+    th {
+      background: #4a4a4a;
+      color: #fff;
+      padding: 5px 8px;
+      text-align: center;
+      font-weight: normal;
+      white-space: nowrap;
+    }
+    td {
+      padding: 4px 8px;
+      border: 1px solid #ddd;
+      text-align: center;
+      vertical-align: middle;
+    }
+    td.skill-name {
+      text-align: left;
+      font-weight: bold;
+      min-width: 120px;
+    }
+    tr:nth-child(even) td { background: #f9f9f9; }
+    .lv-cell { color: #c00; font-weight: bold; }
+    .total-cell {
+      background: #fff8e1 !important;
+      font-weight: bold;
+      color: #c00;
+    }
+    .final-lv {
+      background: #e8f5e9 !important;
+      color: #2a7a2a;
+      font-weight: bold;
+    }
+    .slot-cell { font-family: monospace; color: #555; }
+    .qurious { font-size: 0.85em; color: #7b1fa2; }
+    .tag-q {
+      display: inline-block;
+      background: #7b1fa2;
+      color: white;
+      border-radius: 3px;
+      padding: 1px 5px;
+      font-size: 0.8em;
+      margin-right: 4px;
+    }
+    .tag-assume { background: #e06c00; }
+    .equip-name { text-align: left; }
+    .deco-table td { text-align: left; }
+    .slot-remain td { text-align: center; }
+    .lv0 { color: #aaa; }
+  </style>
+</head>
+<body>
+
+  <h2>🛡️ 装备组合</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>部位</th>
+        <th>装备名称</th>
+        <th>插槽</th>
+        <th>傀异炼成</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>头</td>
+        <td class="equip-name">赫耀头盔・真</td>
+        <td class="slot-cell">4-1-1</td>
+        <td><span class="tag-q tag-assume">假设</span><span class="qurious">+1 寒气炼成　-1 弱点特效</span></td>
+      </tr>
+      <tr>
+        <td>身</td>
+        <td class="equip-name">脉动钢龙逆鳞</td>
+        <td class="slot-cell">3-2-1</td>
+        <td><span class="tag-q">炼成</span><span class="qurious">+1 寒气炼成　-2 钢壳的恩惠</span></td>
+      </tr>
+      <tr>
+        <td>腕</td>
+        <td class="equip-name">冥渊缠铠【怒臂】</td>
+        <td class="slot-cell">4-2-1 <span class="qurious">（原4-0-0）</span></td>
+        <td><span class="tag-q">炼成</span><span class="qurious">-1 怨恨　插槽扩充</span></td>
+      </tr>
+      <tr>
+        <td>腰</td>
+        <td class="equip-name">雪崩腰甲</td>
+        <td class="slot-cell">3-3-2</td>
+        <td><span class="tag-q">炼成</span><span class="qurious">+1 龙气转换　-1 集中</span></td>
+      </tr>
+      <tr>
+        <td>脚</td>
+        <td class="equip-name">冥渊缠铠【怒足】</td>
+        <td class="slot-cell">4-3-2 <span class="qurious">（原3-2-2）</span></td>
+        <td><span class="tag-q tag-assume">假设</span><span class="qurious">插槽扩充</span></td>
+      </tr>
+      <tr>
+        <td>护石</td>
+        <td class="equip-name">龙气转换:2　业铠【修罗】:2</td>
+        <td class="slot-cell">2-2-1</td>
+        <td>—</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>💎 装饰品</h2>
+  <table class="deco-table">
+    <thead>
+      <tr><th>装饰品</th><th>数量</th><th>占用插槽</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>攻击珠【4】</td><td>×1</td><td class="slot-cell">Lv4 ×1</td></tr>
+      <tr><td>龙气珠【4】</td><td>×2</td><td class="slot-cell">Lv4 ×2</td></tr>
+      <tr><td>破龙珠【3】</td><td>×1</td><td class="slot-cell">Lv3 ×1</td></tr>
+      <tr><td>省弹珠【2】</td><td>×1</td><td class="slot-cell">Lv2 ×1</td></tr>
+      <tr><td>蓄幅珠【2】</td><td>×3</td><td class="slot-cell">Lv2 ×3</td></tr>
+      <tr><td>破龙珠【2】</td><td>×1</td><td class="slot-cell">Lv2 ×1</td></tr>
+      <tr><td>缩短珠【2】</td><td>×1</td><td class="slot-cell">Lv2 ×1</td></tr>
+      <tr><td>属击珠【2】</td><td>×1</td><td class="slot-cell">Lv2 ×1</td></tr>
+      <tr><td>攻击珠【2】</td><td>×3</td><td class="slot-cell">Lv3 ×3</td></tr>
+      <tr><td>磐石珠【1】</td><td>×1</td><td class="slot-cell">Lv1 ×1</td></tr>
+      <tr><td>早填珠【1】</td><td>×1</td><td class="slot-cell">Lv1 ×1</td></tr>
+      <tr><td>缓冲珠【1】</td><td>×1</td><td class="slot-cell">Lv1 ×1</td></tr>
+      <tr><td>抑反珠【1】</td><td>×2</td><td class="slot-cell">Lv1 ×2</td></tr>
+    </tbody>
+  </table>
+
+  <h2>📦 剩余空插槽</h2>
+  <table class="slot-remain">
+    <thead>
+      <tr><th>Lv4</th><th>Lv3</th><th>Lv2</th><th>Lv1</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="lv0">0个</td>
+        <td class="lv0">0个</td>
+        <td class="lv0">0个</td>
+        <td class="lv0">0个</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>✅ 发动技能</h2>
+  <table>
+    <thead>
+      <tr>
+        <th class="skill-name">技能</th>
+        <th>头</th>
+        <th>身</th>
+        <th>腕</th>
+        <th>腰</th>
+        <th>脚</th>
+        <th>护石</th>
+        <th>装饰品</th>
+        <th>合计</th>
+        <th>发动</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="skill-name">龙属性攻击强化</td>
+        <td></td><td></td><td></td><td></td><td></td><td></td>
+        <td>3+2</td>
+        <td class="total-cell">5</td>
+        <td class="final-lv">Lv5</td>
+      </tr>
+      <tr>
+        <td class="skill-name">攻击</td>
+        <td></td><td>2</td><td></td><td></td><td></td><td></td>
+        <td>2+3+1</td>
+        <td class="total-cell">7</td>
+        <td class="final-lv">Lv7</td>
+      </tr>
+      <tr>
+        <td class="skill-name">弹丸节约</td>
+        <td></td><td>2</td><td></td><td></td><td></td><td></td>
+        <td>1</td>
+        <td class="total-cell">3</td>
+        <td class="final-lv">Lv3</td>
+      </tr>
+      <tr>
+        <td class="skill-name">伏魔耗命</td>
+        <td></td><td></td><td>2</td><td></td><td>1</td><td></td>
+        <td></td>
+        <td class="total-cell">3</td>
+        <td class="final-lv">Lv3</td>
+      </tr>
+      <tr>
+        <td class="skill-name">蓄力大师</td>
+        <td></td><td></td><td></td><td></td><td></td><td></td>
+        <td>3</td>
+        <td class="total-cell">3</td>
+        <td class="final-lv">Lv3</td>
+      </tr>
+      <tr>
+        <td class="skill-name">寒气炼成</td>
+        <td><span class="qurious">+1</span></td>
+        <td><span class="qurious">+1</span></td>
+        <td></td>
+        <td><span class="qurious">+1</span></td>
+        <td></td><td></td><td></td>
+        <td class="total-cell">3</td>
+        <td class="final-lv">Lv3</td>
+      </tr>
+      <tr>
+        <td class="skill-name">龙气活性</td>
+        <td>1</td><td></td><td></td><td></td><td></td><td></td>
+        <td>2</td>
+        <td class="total-cell">3</td>
+        <td class="final-lv">Lv3</td>
+      </tr>
+      <tr>
+        <td class="skill-name">龙气转换</td>
+        <td></td><td></td><td></td>
+        <td><span class="qurious">+1</span></td>
+        <td></td>
+        <td>2</td>
+        <td></td>
+        <td class="total-cell">3</td>
+        <td class="final-lv">Lv3</td>
+      </tr>
+      <tr>
+        <td class="skill-name">集中</td>
+        <td></td><td></td><td></td>
+        <td>3<span class="qurious">-1</span></td>
+        <td></td><td></td>
+        <td>1</td>
+        <td class="total-cell">3</td>
+        <td class="final-lv">Lv3</td>
+      </tr>
+      <tr>
+        <td class="skill-name">业铠【修罗】</td>
+        <td></td><td></td><td></td><td></td><td></td>
+        <td>2</td>
+        <td></td>
+        <td class="total-cell">2</td>
+        <td class="final-lv">Lv2</td>
+      </tr>
+      <tr>
+        <td class="skill-name">利刃</td>
+        <td></td><td>2</td><td></td><td></td><td></td><td></td><td></td>
+        <td class="total-cell">2</td>
+        <td class="final-lv">Lv2</td>
+      </tr>
+      <tr>
+        <td class="skill-name">怨恨</td>
+        <td></td><td></td>
+        <td>1<span class="qurious">-1</span></td>
+        <td></td>
+        <td>1</td>
+        <td></td><td></td>
+        <td class="total-cell">1</td>
+        <td class="final-lv">Lv1</td>
+      </tr>
+      <tr>
+        <td class="skill-name">弱点特效【属性】</td>
+        <td></td><td></td><td></td><td></td><td></td><td></td>
+        <td>1</td>
+        <td class="total-cell">1</td>
+        <td class="final-lv">Lv1</td>
+      </tr>
+      <tr>
+        <td class="skill-name">坚若磐石</td>
+        <td></td><td></td><td></td><td></td><td></td><td></td>
+        <td>1</td>
+        <td class="total-cell">1</td>
+        <td class="final-lv">Lv1</td>
+      </tr>
+      <tr>
+        <td class="skill-name">装填速度</td>
+        <td></td><td></td><td></td><td></td><td></td><td></td>
+        <td>1</td>
+        <td class="total-cell">1</td>
+        <td class="final-lv">Lv1</td>
+      </tr>
+      <tr>
+        <td class="skill-name">减轻后坐力</td>
+        <td></td><td></td><td></td><td></td><td></td><td></td>
+        <td>2</td>
+        <td class="total-cell">2</td>
+        <td class="final-lv">Lv2</td>
+      </tr>
+      <tr>
+        <td class="skill-name">缓冲</td>
+        <td></td><td></td><td></td><td></td><td></td><td></td>
+        <td>1</td>
+        <td class="total-cell">1</td>
+        <td class="final-lv">Lv1</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
